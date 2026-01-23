@@ -14,3 +14,7 @@
 x86_64:
 - rhel-8-for-x86_64-baseos-rpms
 - rhel-8-for-x86_64-appstream-rpms
+
+aarch64:
+- rhel-9-for-aarch64-baseos-rpms
+- rhel-9-for-aarch64-appstream-rpms
